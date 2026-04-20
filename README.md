@@ -1,6 +1,6 @@
-# 📚 WikiTool — Local RAG for Any Wiki Page
+# 🧠 WikiWise — Local RAG for Any Wiki Page
 
-WikiTool is a **fully local** Retrieval-Augmented Generation (RAG) application that lets you paste any **Wikipedia** or **Fandom Wiki** URL and ask natural-language questions about its content. Answers are generated entirely on your machine using [Ollama](https://ollama.com/) + **Mistral 7B** — no API keys, no cloud, no data leaves your computer.
+WikiWise is a **fully local** Retrieval-Augmented Generation (RAG) application that lets you paste any **Wikipedia** or **Fandom Wiki** URL and ask natural-language questions about its content. Answers are generated entirely on your machine using [Ollama](https://ollama.com/) + **Mistral 7B** — no API keys, no cloud, no data leaves your computer.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white" />
@@ -100,8 +100,8 @@ ollama pull mistral
 ### 2. Clone & install dependencies
 
 ```bash
-git clone https://github.com/doganaykanbur/wikitool.git
-cd wikitool
+git clone https://github.com/doganaykanbur/wikiwise.git
+cd wikiwise
 pip install -r requirements.txt
 ```
 
